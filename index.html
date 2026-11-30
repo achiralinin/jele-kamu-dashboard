@@ -671,7 +671,7 @@ const grpRows = g=>{
     return `<tr>
       <td style="padding-left:34px"><span style="color:var(--muted)">${i.n}</span>${i.ads?'<span class="adchip">ยังรันแอดอยู่</span>':''}${i.nokpi?'<span class="adchip">ไม่นับใน KPI</span>':''}${meta}</td>
       <td class="num"></td><td class="num">${i.b?fmt(i.b):'<span class="dash">–</span>'}</td>
-      <td class="num sep">${i.r?fmt(i.r):'<span class="dash">–</span>'}</td>${i.viewsOnly?'<td class="num"><span class="dash">–</span></td>':actCell(i.ar,i.r)}
+      <td class="num sep">${i.r?fmt(i.r):'<span class="dash">–</span>'}</td>${actCell(i.ar,i.r)}
       <td class="num sep">${i.v?fmt(i.v):'<span class="dash">–</span>'}</td>${actCell(i.av,i.v)}
       <td class="num sep">${i.e?fmt(i.e):'<span class="dash">–</span>'}</td>${i.viewsOnly?'<td class="num"><span class="dash">–</span></td>':actCell(i.ae,i.e)}
     </tr>`;
