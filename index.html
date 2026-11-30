@@ -669,7 +669,7 @@ const grpRows = g=>{
       · <a href="${i.url}" target="_blank" rel="noopener">โปรไฟล์</a>
       ${i.post?`· <a href="${i.post}" target="_blank" rel="noopener">โพสต์</a>`:''}</span>` : '';
     return `<tr>
-      <td style="padding-left:34px"><span style="color:var(--muted)">${i.n}</span>${i.ads?'<span class="adchip">ยังรันแอดอยู่</span>':''}${i.nokpi?'<span class="adchip">ไม่นับใน KPI</span>':''}${meta}</td>
+      <td style="padding-left:34px"><span style="color:var(--muted)">${i.n}</span>${i.ads?'<span class="adchip">ยังรันแอดอยู่</span>':''}${i.nokpi?'<span class="adchip">ไม่นับใน KPI</span>':''}${i.live&&i.live.views_src==='ads'?'<span class="adchip" title="ลิงก์ในชีทไม่ตรงกับคลิปที่ยิงแอด ใช้ Impressions จาก TikTok Ads Manager แทนชั่วคราว">วิวจากแอด</span>':''}${meta}</td>
       <td class="num"></td><td class="num">${i.b?fmt(i.b):'<span class="dash">–</span>'}</td>
       <td class="num sep">${i.r?fmt(i.r):'<span class="dash">–</span>'}</td>${actCell(i.ar,i.r)}
       <td class="num sep">${i.v?fmt(i.v):'<span class="dash">–</span>'}</td>${actCell(i.av,i.v)}
