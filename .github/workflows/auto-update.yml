@@ -24,7 +24,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 8          # กันค้างยาว — เดิมรัน 15 นาทีแล้วล้ม
+    timeout-minutes: 15         # 67 ลิงก์ ใช้ราว 6-7 นาที (4 แดชบอร์ด)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
