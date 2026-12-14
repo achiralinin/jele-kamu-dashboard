@@ -132,6 +132,9 @@ def main():
 
         print(f"  Scraping @{username}...")
         data = scrape_tiktok_video(link)
+        if not data:                      # ล้มครั้งแรกบ่อยเพราะ TikTok ตอบช้า ลองอีกรอบ
+            time.sleep(random.uniform(3, 5))
+            data = scrape_tiktok_video(link, timeout=40)
         if data:
             data['ok'] = True          # ดึงสดสำเร็จรอบนี้
             data['as_of'] = now
