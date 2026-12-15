@@ -54,6 +54,71 @@
     "fb_reach": 711010,
     "fb_eng": 2729
   },
+  "sampling_1": {
+    "fb_views": 101057,
+    "fb_eng": 26,
+    "fb_reach": 78986
+  },
+  "sampling_2": {
+    "fb_views": 117837,
+    "fb_reach": 75900,
+    "fb_eng": 63
+  },
+  "sampling_3": {
+    "fb_views": 235800,
+    "fb_reach": 74790
+  },
+  "sampling_4": {
+    "fb_views": 27500,
+    "fb_reach": 9800
+  },
+  "awo_6": {
+    "fb_views": 60253,
+    "fb_reach": 36735
+  },
+  "p2_vdo_1": {
+    "fb_views": 234419,
+    "fb_reach": 151281
+  },
+  "p2_vdo_2": {
+    "fb_views": 257882,
+    "fb_reach": 147120
+  },
+  "p2_awo_1": {
+    "fb_views": 187627,
+    "fb_reach": 124169
+  },
+  "p2_awo_2": {
+    "fb_views": 192030,
+    "fb_reach": 103295
+  },
+  "p2_page_consumer": {
+    "fb_views": 1821754,
+    "fb_reach": 831190
+  },
+  "p2_page_paiya": {
+    "fb_views": 1589500,
+    "fb_reach": 489854
+  },
+  "p2_page_cheepao": {
+    "fb_views": 1375594
+  },
+  "p2_vdo_0": {
+    "fb_views": 582590,
+    "fb_reach": 274006
+  },
+  "p2_awo_3": {
+    "fb_views": 186114,
+    "fb_reach": 124145
+  },
+  "p2_awo_4": {
+    "fb_views": 193044,
+    "fb_reach": 134011
+  },
+  "p2_pro_5": {
+    "fb_views": 150070,
+    "fb_reach": 114119
+  },
   "_tiktok": {
     "vdo_teaser": {
       "views": 241000,
@@ -227,59 +292,5 @@
     }
   },
   "_tiktok_updated": "2026-09-04 10:02",
-  "sampling_1": {
-    "fb_views": 101057,
-    "fb_eng": 26,
-    "fb_reach": 78986
-  },
-  "sampling_2": {
-    "fb_views": 117837,
-    "fb_reach": 75900,
-    "fb_eng": 63
-  },
-  "sampling_3": {
-    "fb_views": 235800,
-    "fb_reach": 74790
-  },
-  "sampling_4": {
-    "fb_views": 27500,
-    "fb_reach": 9800
-  },
-  "awo_6": {
-    "fb_views": 60253,
-    "fb_reach": 36735
-  },
-  "p2_vdo_1": {
-    "fb_views": 78027,
-    "fb_reach": 45949
-  },
-  "p2_vdo_2": {
-    "fb_views": 45378,
-    "fb_reach": 31385
-  },
-  "p2_awo_1": {
-    "fb_views": 187627,
-    "fb_reach": 124169
-  },
-  "p2_awo_2": {
-    "fb_views": 192030,
-    "fb_reach": 103295
-  },
-  "p2_page_consumer": {
-    "fb_views": 878000,
-    "fb_reach": 597000
-  },
-  "p2_page_paiya": {
-    "fb_views": 1589500,
-    "fb_reach": 489854
-  },
-  "p2_page_cheepao": {
-    "fb_views": 316000,
-    "fb_reach": 268000
-  },
-  "p2_vdo_0": {
-    "fb_views": 225615,
-    "fb_reach": 136371
-  },
   "_tiktok_reach_source": "TikTok Ads Manager, ระดับ Ad, Lifetime, ดึง 30 พ.ย. 2026 (UTC) · todaymydae = ผลรวม 2 แอด"
 }
