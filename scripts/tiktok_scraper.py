@@ -132,9 +132,14 @@ def main():
 
         print(f"  Scraping @{username}...")
         data = scrape_tiktok_video(link)
-        if not data:                      # ล้มครั้งแรกบ่อยเพราะ TikTok ตอบช้า ลองอีกรอบ
+        if not data or not data.get('views'):   # ล้มครั้งแรก หรือ TikTok ตอบยอดวิวเป็น 0 → ลองอีกรอบ
             time.sleep(random.uniform(3, 5))
-            data = scrape_tiktok_video(link, timeout=40)
+            data = scrape_tiktok_video(link, timeout=40) or data
+        # TikTok บางครั้งตอบ view_count = 0 ทั้งที่คลิปมียอดแล้ว ถ้ารอบก่อนเคยมียอด ให้ถือว่ารอบนี้ล้ม
+        old_views = (previous.get(username) or {}).get('views') if isinstance(previous.get(username), dict) else None
+        if data and not data.get('views') and old_views:
+            print(f"    Views = 0 (รอบก่อน {old_views:,}) — TikTok ตอบผิด ใช้ค่ารอบก่อนแทน")
+            data = None
         if data:
             data['ok'] = True          # ดึงสดสำเร็จรอบนี้
             data['as_of'] = now
